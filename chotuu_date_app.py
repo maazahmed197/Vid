@@ -103,14 +103,14 @@ components.html(
         const dist = Math.hypot(e.clientX - btnCenterX, e.clientY - btnCenterY);
         if (dist < 90) {{
             moveNoButton();
-            msg.innerText = "Nice try 😏 pick Yes instead!";
+            msg.innerText = "Haha Nice try 😏 pick Yes instead!";
         }}
     }});
 
     noBtn.addEventListener('touchstart', function(e) {{
         e.preventDefault();
         moveNoButton();
-        msg.innerText = "Haha you can't catch me on mobile either 😌";
+        msg.innerText = "Haha Nice try 😏 pick Yes instead!";
     }});
 
     yesBtn.addEventListener('click', function() {{
